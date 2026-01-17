@@ -1,0 +1,64 @@
+<div id="game-app">
+    <div id="selection-screen">
+        <div class="screen-content">
+            <h1 class="gold-text">构建你的年度语录</h1>
+            <p class="white-text">请挑选 6 张卡牌组成你的应对卡组</p>
+            <div id="pool-display" class="card-grid"></div>
+            <div id="selection-status" class="white-text">已选择: 0 / 6</div>
+            <button id="start-game-btn" class="disabled-btn" disabled onclick="startGame()">开始年夜饭</button>
+        </div>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <h1 class="game-title">年夜饭喝点丝瓜汤 · DeckBuilder</h1>
+
+        <div class="status-bar">
+            <div class="stat">
+                <span>我的压力 (MAX 10)</span>
+                <div class="bar"><div id="stress-fill" class="fill red-bar"></div></div>
+            </div>
+            <div class="stat">
+                <span>亲戚耐心</span>
+                <div class="bar"><div id="patience-fill" class="fill green-bar"></div></div>
+            </div>
+        </div>
+
+        <div class="main-stage">
+            <div id="turn-counter">第 1 位亲戚 | 回合: 1</div>
+            
+            <div class="deck-info">
+                <span id="draw-count">抽牌堆: 0</span> | <span id="discard-count">弃牌堆: 0</span>
+            </div>
+
+            <div class="relative-box">
+                <div id="relative-avatar" class="avatar-circle">?</div>
+                <div id="relative-name" class="relative-name">加载中...</div>
+            </div>
+            
+            <div class="dialogue-cloud" id="drop-zone">
+                <p id="q-text">准备好应对了吗？</p>
+                <div id="timer-num">20</div>
+                <div class="drop-hint">将手牌拖到此处应对</div>
+            </div>
+        </div>
+
+        <div class="card-hand" id="hand-display"></div>
+
+        <div id="end-screen" class="hidden">
+            <div class="end-content">
+                <h2 id="end-line-1">结局标题</h2>
+                <div class="l2-container">
+                   <p id="end-line-2" class="text-white">结局文案内容</p>
+                </div>
+                
+                <div id="failure-joke" class="end-group-special">
+                    <p class="text-gray small-font">失败结局？</p>
+                    <p class="text-white">也谈不上失败，反正掀桌那下可爽了</p>
+                </div>
+                
+                <div id="final-stat" class="gold-text"></div>
+                <button class="restart-btn" onclick="backToMenu()">返回主菜单</button>
+            </div>
+        </div>
+    </div>
+</div>
